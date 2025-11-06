@@ -77,6 +77,3 @@ Performance was measured across multiple evaluation metrics:
 - Develop **stacked ensemble models** combining XGBoost, LightGBM, and CatBoost with meta-model voting for enhanced performance.  
 
 ---
-
-## 📂 Repository Structure
-
